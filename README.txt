@@ -1,5 +1,2 @@
-Biblioteca Mia v0.5
-Caricare i nove file nella radice GitHub Pages. Backup prima di aggiornare.
-Proprietari e letture individuali: i libri precedenti sono assegnati ad Andrea; modificabili.
-Copertine: recupero ISBN per schede senza URL, foto JPEG compressa locale nel backup. Limite spazio localStorage; nessuna sincronizzazione.
-SBN manuale, BnF ancora soggetto a CORS.
+Biblioteca Mia v0.6
+Caricare tutti i nove file nella root GitHub Pages. Fare prima un backup JSON. Stati precedenti non indicato, non mi interessa e da leggere diventano Non letto. Conservati tutti i libri e lo stato principale; dati familiari non piu utilizzati. Priorita indipendente. Nessun costo aggiuntivo.
