@@ -1,6 +1,6 @@
 'use strict';
-const CACHE='biblioteca-mia-shell-v03';
-const SHELL=['./','./index.html','./style.css?v=03','./app.js?v=03','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
+const CACHE='biblioteca-mia-shell-v04';
+const SHELL=['./','./index.html','./style.css?v=04','./app.js?v=04','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE&&(k.startsWith('biblioteca-mia-shell-')||k==='biblioteca-v1')).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
