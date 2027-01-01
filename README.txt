@@ -6,3 +6,5 @@ Versione 0.8: scaffale con stato e priorita sovrapposti, apertura scheda da cope
 Profilo lettore: Statistiche > Valuta le letture passate. Feedback e profilo locali, inclusi nel backup JSON. Nessuna API AI.
 
 Nuova identita visiva; chiavi di archiviazione e URL invariati.
+
+Versione 0.8.2: DNA letterario locale, dettagli libro chiusi, analisi euristica di temi e generi. Nessuna AI remota.
