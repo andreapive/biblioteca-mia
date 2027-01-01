@@ -8,3 +8,5 @@ Profilo lettore: Statistiche > Valuta le letture passate. Feedback e profilo loc
 Nuova identita visiva; chiavi di archiviazione e URL invariati.
 
 Versione 0.8.2: DNA letterario locale, dettagli libro chiusi, analisi euristica di temi e generi. Nessuna AI remota.
+
+Versione 0.8.3: ritratto discorsivo locale, radici dichiarate, esportazione JSON con istruzioni per ChatGPT e importazione manuale del ritratto. Nessuna API AI integrata. Il ritratto e le radici sono salvati separatamente in locale: conservare anche il file profilo esportato.
